@@ -1,0 +1,9 @@
+.DS_Store
+.playwright-cli/
+cache/
+output/
+assets/map-background.png
+
+# Local runtime files
+*.log
+*.pid
